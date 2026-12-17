@@ -83,3 +83,7 @@ Try the UI without GitHub or Claude: `RACCOON_FAKE=1` (fake agent and local git)
 
 Everything this project creates is named `raccoon-*` (containers, volumes, networks) and labelled `open-raccoon.*`. Never run global Docker cleanups (`docker system prune` etc.) on a shared host; Open Raccoon's janitor removes only its own workspaces.
 # open-raccoon-test
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose changes, branch naming, and the review process.
