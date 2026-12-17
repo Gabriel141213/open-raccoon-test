@@ -87,3 +87,7 @@ Everything this project creates is named `raccoon-*` (containers, volumes, netwo
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose changes, branch naming, and the review process.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for notable changes to this project.
